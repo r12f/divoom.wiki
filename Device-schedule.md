@@ -35,7 +35,7 @@ schedules:
   - system set-brightness 80
 ```
 
-For more on what operations we support, feel free to check our [Divoom device DSL](https://github.com/r12f/divoom/wiki/Device-DSL) doc.
+For more on what operations we support, feel free to check our [Device DSL](https://github.com/r12f/divoom/wiki/Device-DSL) doc.
 
 ## Use it in Divoom Gateway
 
