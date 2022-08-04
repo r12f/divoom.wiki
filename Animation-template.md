@@ -39,7 +39,7 @@ For example, the parameter of this template below is `{text}`, and we can evalua
 
 In Divoom Gateway, we use `./animation-templates` folder as the default folder for storing all templates. Once launched, we will scan this folder, and use the file name without extension as the template name to create all templates.
 
-Our test folder is one of example to demo, how files are organized: <https://github.com/r12f/divoom/tree/main/divoom/test_data/animation_template_tests/input>.
+Our test folder is one of example to demo how files are organized: <https://github.com/r12f/divoom/tree/main/divoom/test_data/animation_template_tests/input>. And this will give us 3 templates with names: `template_simple`, `template_simple_text` and `template_image`.
 
 ```
 X:.
@@ -66,3 +66,6 @@ We can also use `-t` parameter to specify which folder to use:
 ```
 divoom-gateway 192.168.0.123 -t ./animation-templates
 ```
+
+Then we can invoke the template via the swagger UI:
+![image](https://user-images.githubusercontent.com/1533278/182887159-53d0fed2-9ca3-43dc-b270-2f7215f9af05.png)
